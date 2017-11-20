@@ -1,7 +1,7 @@
 Bienvenid@ a la wiki de Censos.
 
 # Índice
-1. Tecnología usada
+1. [Tecnología usada](https://github.com/EGC-G2-Trabajo-1718/egc-censos/wiki#1-tecnolog%C3%ADa-usada)
 2. Funcionalidades
 3. API
 
