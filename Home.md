@@ -4,6 +4,7 @@ Bienvenid@ a la wiki de Censos.
 1. [Tecnología usada](https://github.com/EGC-G2-Trabajo-1718/egc-censos/wiki#1-tecnolog%C3%ADa-usada)
 2. Funcionalidades
 3. API
+4. Otras utilidades
 
 ***
 
@@ -13,3 +14,8 @@ Hemos decidido hacer uso del framework [Django](https://docs.djangoproject.com/e
 
 Como IDE desarrollaremos sobre PyCharm (en su versión Community), corriendo sobre Ubuntu 16.04 (o una máquina virtual en la máquina de cada desarrollador).
 
+# 4. Otras utilidades
+* [Trello](https://trello.com/b/dA4Pf6h5/egc-censos)
+* [Wiki oficial](https://1984.lsi.us.es/wiki-egc/index.php?title=Administraci%C3%B3n_de_censos_-_17_18_-_G2)
+* [Presentación de Integración](https://docs.google.com/presentation/d/1bs3pCWYB0ePBnDEmBinUXMzbSom0jY2sXholw-65zg8/edit#slide=id.p)
+* [Repositorio del año pasado](https://github.com/AgoraUS-G1-1617/CensoEGC)
